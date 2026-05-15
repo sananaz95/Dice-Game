@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dice game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🎲 Dice Game 🎲</h1>
+
+    <div class="player">
+
+        <!-- You -->
+        <div class="player-box">
+            <h2>You</h2>
+
+            <div class="dice" id="playerDice">🎲</div>
+
+            <div class="score">
+                Score:
+                <span id="player-score">0</span>
+            </div>
+        </div>
+
+        <!-- Computer -->
+        <div class="player-box">
+            <h2>Computer</h2>
+
+            <div class="dice" id="computerDice">🎲</div>
+
+            <div class="score">
+                Score:
+                <span id="computer-score">0</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Button -->
+    <button onclick="rollDice()">Roll Dice</button>
+
+    <!-- Result -->
+    <div id="result">
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
